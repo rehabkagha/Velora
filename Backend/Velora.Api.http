@@ -1,0 +1,11 @@
+@Velora.Api_HostAddress = http://localhost:5188
+
+GET {{Velora.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{Velora.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
